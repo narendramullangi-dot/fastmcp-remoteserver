@@ -10,8 +10,7 @@ from fastmcp.server.auth.providers.github import GitHubProvider
 
 # Create FastMCP app with GitHub OAuth
 app = FastMCP(
-    name="fastmcp-demo",
-    auth=auth
+    name="fastmcp-demo"
 )
 
 # Example tools
