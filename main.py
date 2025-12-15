@@ -1,16 +1,16 @@
 from fastmcp import FastMCP
-from fastmcp.server.auth.providers.github import GitHubProvider
+# from fastmcp.server.auth.providers.github import GitHubProvider
 
 # Create a GitHub OAuth provider
-auth = GitHubProvider(
-    client_id="Ov23libLnH7yPpV4bDqO",         # Your GitHub Client ID
-client_secret="e4ca96416496da6dfc84650baa48decf8386d4f6",  # Your GitHub Secret
-base_url="http://127.0.0.1:8000"         # Your server base URL
- )
+# auth = GitHubProvider(
+#     client_id="Ov23libLnH7yPpV4bDqO",         # Your GitHub Client ID
+# client_secret="e4ca96416496da6dfc84650baa48decf8386d4f6",  # Your GitHub Secret
+# base_url="http://127.0.0.1:8000"         # Your server base URL
+#  )
 
 # Create FastMCP app with GitHub OAuth
 app = FastMCP(
-    name="fastmcp-demo",auth=auth
+    name="fastmcp-demo"
 )
 
 # Example tools
